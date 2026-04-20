@@ -1,4 +1,4 @@
-/* PIP-BOY NEW VEGAS — RESPONSIVE + FIEL (ÁMBAR) */
+/* PIP-BOY NEW  */
 :root{
   --amber: #ffea00;
   --bg:#060500;
@@ -242,17 +242,116 @@ body{
   scrollbar-color: #ffea00 #060500;
 }
 
-/* responsive adjustments */
+/* =====  RESPONSIVE  ===== */
+
+/* evita cortes raros por vh en móvil */
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* contenedor principal más flexible */
+.crt{
+  min-height: 100dvh;
+  height: auto;
+  padding: 10px;
+}
+
+/* frame deja de forzar altura fija */
+.pipframe{
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  min-height: 100dvh;
+}
+
+/* ===== TABLET ===== */
 @media (max-width: 1000px){
-  .pb-main{flex-direction:column}
-  .pb-left{width:100%;order:2;display:flex;flex-direction:row;gap:8px;overflow:auto;padding:8px;max-height:none}
-  .item-list{flex-direction:row;gap:6px;overflow:auto}
-  .pb-right{order:1;padding:8px}
-  .grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+
+  .pb-main{
+    flex-direction: column;
+    overflow: visible;
+  }
+
+  .pb-left{
+    width: 100%;
+    order: 2;
+    flex-direction: column;
+    overflow: visible;
+  }
+
+  .item-list{
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  .pb-right{
+    order: 1;
+  }
+
+  .grid{
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
 }
-@media (max-width:600px){
-  :root{--base-font:16px}
-  .title-main{font-size:16px}
-  .startup-logo{font-size:28px}
+
+/* ===== MÓVIL ===== */
+@media (max-width: 600px){
+
+  :root{
+    --base-font: 15px;
+  }
+
+  body{
+    font-size: var(--base-font);
+  }
+
+  .pb-top{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .menu{
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .menu-btn{
+    flex: 1;
+    text-align: center;
+  }
+
+  .pb-main{
+    padding: 10px;
+  }
+
+  .pb-left{
+    padding: 10px;
+  }
+
+  .grid{
+    grid-template-columns: 1fr;
+  }
+
+  .modal-box{
+    width: 95%;
+  }
+
+  .startup-logo{
+    font-size: 24px;
+  }
+}
+
+/* ===== FIX Cards ===== */
+.card, .list-item, .stat-block{
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+/* ===== FIX IMÁGENES  ===== */
+img{
+  max-width: 100%;
+  height: auto;
+}
   .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
-}
+
