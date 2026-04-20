@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portafolio — Edward</title>
+
+  <!-- Tipografías monoespaciadas retro -->
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/icon.png" type="image/png">
+  <link rel="stylesheet" href="style/Style.css">
+</head>
+<body>
+  <!-- STARTUP overlay -->
+  <div id="startup" class="startup" aria-hidden="false">
+    <div class="startup-box">
+      <div class="startup-logo">PIP-BOY</div>
+      <div class="startup-sub">PORTFOLIO — EDWARD</div>
+      <div class="startup-progress"><span id="startupBar"></span></div>
+    </div>
+  </div>
+
+  <div class="crt" role="application" aria-label="Portafolio estilo Pip-Boy">
+    <div class="pipframe" id="pipframe">
+      <!-- Top bar -->
+      <header class="pb-top">
+        <div class="brand">
+          <div class="logo">
+           <img src="img/log.jpeg" alt="Logo">
+          </div>
+          <div class="titles">
+            <div class="title-main" id="pb-title">Edward Duarte</div>
+            <div class="title-sub">Portafolio — Diseñador / Desarrollador — Paginas, limpias y accesibles.
+            Adicionalmente Tecnico Contable</div>
+          </div>
+        </div>
+
+        <nav class="menu" role="tablist" aria-label="Menú principal">
+          <button class="menu-btn active" data-tab="home">HOME</button>
+          <button class="menu-btn" data-tab="about">SOBRE MÍ</button>
+          <button class="menu-btn" data-tab="projects">PROYECTOS</button>
+          <button class="menu-btn" data-tab="contact">CONTACTO</button>
+        </nav>
+      </header>
+
+      <!-- Main content -->
+      <main class="pb-main">
+        <!-- Left column -->
+        <aside class="pb-left" aria-hidden="false">
+          <div class="stat-block">
+            <div class="stat-key">Age</div>
+            <div class="stat-val">23</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-key">CARRY</div>
+            <div class="stat-val" id="carry">23/???</div>
+          </div>
+          <div class="stat-block">
+            <div class="stat-key">LOCATION</div>
+            <div class="stat-val">Colombia</div>
+          </div>
+
+          <div class="search-wrap">
+            <input id="q" type="search" placeholder="Buscar proyectos..." aria-label="Buscar proyectos">
+            <select id="filter" aria-label="Filtrar proyectos">
+              <option value="all">Todos</option>
+              <option value="web">Web</option>
+              <option value="game">Game</option>
+              <option value="design">Design</option>
+            </select>
+          </div>
+
+          <div class="list-title">Proyectos</div>
+          <div id="list" class="item-list" role="list"></div>
+        </aside>
+
+        <!-- Right column -->
+        <section class="pb-right">
+          <section id="home" class="tab-panel active" role="tabpanel">
+            <h2>Bienvenido</h2>
+            <p>Hola soy <strong>Edward</strong>. Combino estética retro-futurista con interfaces modernas. Aquí encontrarás un pcoco sobre mi, mis proyectos, habilidades y las formas de contactarme.</p>
+            <ul class="quick">
+              <li><strong>Especialidad:</strong>  WEb Dev/Designer</li>
+              <li><strong>Stack:</strong> HTML, CSS, JavaScript, and more</li>
+            </ul>
+          </section>
+
+          <section id="about" class="tab-panel" role="tabpanel" hidden>
+            <h2>Sobre mí</h2>
+            <p>Desarrollador apasionado y motivado por interfaces temáticas, diferentes y experiencia del usuario. Me gusta centrarme en los proyectos que desarrollo, adicionalmente soy tecnico en contabilidad.</p>
+            <h3>Habilidades</h3>
+            <div class="skills">
+              <div class="skill">HTML/CSS</div>
+              <div class="skill">JavaScript</div>
+              <div class="skill">React</div>
+              <div class="skill">Game Dev</div>
+              <div class="skill">UI/UX</div>
+            </div>
+          </section>
+
+          <section id="projects" class="tab-panel" role="tabpanel" hidden>
+            <h2>Proyectos</h2>
+            <div id="grid" class="grid" aria-live="polite">
+                
+            </div>
+          </section>
+
+          <section id="contact" class="tab-panel" role="tabpanel" hidden>
+            <h2>Contacto</h2>
+            <p>Envíame un mensaje, contacta conmigo</p>
+            <div class="button-container">
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/573153821998" class="pip-btn" target="_blank">
+       Enviar mensaje
+    </a>
+
+    <!-- Botón Web -->
+    <a href="https://www.edmatech.com/es/index.html" class="pip-btn" target="_blank">
+       Visitar negocio
+    </a>
+  </div>
+    </section>
+          </section>
+        </section>
+      </main>
+
+      <!-- modal detalle -->
+      <div id="modal" class="modal" role="dialog" aria-hidden="true">
+        <div class="modal-box">
+          <h3 id="mTitle"></h3>
+          <p id="mDesc"></p>
+          <div class="meta-row"><span>Peso: <b id="mWeight"></b></span> <span>Valor: <b id="mValue"></b></span></div>
+          <div class="modal-actions"><button id="closeModal" class="btn">Cerrar</button><a id="visitLink" class="btn" href="#" target="_blank" rel="noopener">Visitar</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
