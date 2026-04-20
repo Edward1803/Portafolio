@@ -183,3 +183,5 @@ runStartup(()=> {
   // small focus hint
   document.querySelector('.menu-btn.active')?.focus();
 });
+clickSound.volume = 0.4;
+clickSound.play().catch(()=>{});
